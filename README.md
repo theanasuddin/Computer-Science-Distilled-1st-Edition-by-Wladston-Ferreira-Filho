@@ -17,7 +17,7 @@
  - **COMPUTER ARCHITECTURE** :computer:: Because the inner workings of our beloved computers are fascinating.
  - **PROGRAMMING LANGUAGES** :page_facing_up:: The basic rules behind all languages computers can follow.
 
-> :pushpin: Click [here](https://cutt.ly/HnmeWxR) to download the PDF version of the book.
+> :pushpin: Get the book from its [official website](https://code.energy/computer-science-distilled/).
 
 ## My Opinion :speech_balloon:
 
